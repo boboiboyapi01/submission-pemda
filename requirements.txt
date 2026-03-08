@@ -1,0 +1,8 @@
+requests
+beautifulsoup4
+pandas
+pytest
+pytest-cov
+gspread
+oauth2client
+psycopg2-binary
